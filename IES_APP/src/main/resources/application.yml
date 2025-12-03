@@ -1,0 +1,39 @@
+server:
+  port: 9595
+spring:
+  application:
+    name: IES_APP
+
+  datasource:
+    username: SYSTEM
+    password: jagannath
+    url: jdbc:oracle:thin:@suresh:1522:XE
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        show_sql: true
+  mvc:
+    view:
+      prefix: /views/
+      suffix: .jsp
+      
+  mail:
+    host: smtp.gmail.com
+    username: asureshdora22@gmail.com
+    password: Dorasuresh@2
+    port: 587
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          ssl:
+            trust: smtp.gmail.com
+          tls: true
+            
+

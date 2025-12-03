@@ -1,0 +1,26 @@
+server:
+  port: 2525
+spring:
+  application:
+    name: SocialSecurityAdministrationApp
+
+
+
+  datasource:
+      username: SYSTEM
+      password: jagannath
+      url: jdbc:oracle:thin:@suresh:1522:XE
+      driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        show_sql: true
+        
+apps: 
+  message: 
+    noData: No Data Found
+    nullPointerException: Something Error try Some time
+    invalidId: "Invalid Id"
